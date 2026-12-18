@@ -1,11 +1,3 @@
-# Hi, I'm Kamran
-
-QA Lead & Automation Engineer with 5+ years in banking and fintech.
-Building Java-based test automation frameworks for web, mobile and API testing.
-
-📍 Baku, Azerbaijan (UTC+4) 
-💼 [LinkedIn](https://www.linkedin.com/in/aliyev-kamran/) · 📧 kamranalv01@gmail.com
-
 ## 🛠 Tech Stack
 
 [![Skills](https://skillicons.dev/icons?i=java,selenium,postman,jenkins,githubactions,git,gitlab,bitbucket,linux,apple,androidstudio,grafana)](https://skillicons.dev)

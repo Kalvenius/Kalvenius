@@ -1,5 +1,3 @@
-## 🛠 Tech Stack
-
 [![Skills](https://skillicons.dev/icons?i=java,selenium,postman,jenkins,githubactions,git,gitlab,bitbucket,linux,apple,androidstudio,grafana)](https://skillicons.dev)
 
 ![Appium](https://img.shields.io/badge/Appium-662CAB?style=for-the-badge&logo=appium&logoColor=white)

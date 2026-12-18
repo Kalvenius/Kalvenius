@@ -1,4 +1,4 @@
-# Hi, I'm Kamran 👋
+# Hi, I'm Kamran
 
 QA Lead & Automation Engineer with 5+ years in banking and fintech.
 Building Java-based test automation frameworks for web, mobile and API testing.
@@ -20,6 +20,3 @@ Building Java-based test automation frameworks for web, mobile and API testing.
 ![Confluence](https://img.shields.io/badge/Confluence-172B4D?style=for-the-badge&logo=confluence&logoColor=white)
 ![Kibana](https://img.shields.io/badge/Kibana-005571?style=for-the-badge&logo=kibana&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-
-## 📂 Featured Projects
-- *()*
